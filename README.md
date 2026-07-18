@@ -5,6 +5,6 @@ PyTorch implementation for GeoThreat: Transferable Targeted Adversarial Attacks 
 The code will be released upon acceptance.
 
 <p align="center">
-<img src=./GeoThreat.png width="666">
+<img src=./GeoThreat.png width="521">
 </p>
 
